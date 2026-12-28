@@ -77,7 +77,7 @@ not from the skill. The specification templates they mention ship with the full 
 ## Author
 
 Vitaliy Tsiupin, .NET Full-Stack Developer.
-[tsiupin.dev](https://tsiupin.dev) · [GitHub](https://github.com/Weretik)
+[GitHub](https://github.com/Weretik)
 
 ## License
 
