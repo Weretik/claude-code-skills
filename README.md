@@ -76,7 +76,7 @@ not from the skill. The specification templates they mention ship with the full 
 
 ## Author
 
-Vitaliy Tsiupin, full-stack .NET + React developer, AI integration in business systems.
+Vitaliy Tsiupin, .NET Full-Stack Developer.
 [tsiupin.dev](https://tsiupin.dev) · [GitHub](https://github.com/Weretik)
 
 ## License
